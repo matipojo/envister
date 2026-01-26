@@ -1,6 +1,6 @@
 {
   "name": "envister",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "A command-line tool for managing cloud secrets (GCP, AWS) with smart change detection and conflict resolution",
   "main": "dist/cli/index.js",
   "types": "dist/cli/index.d.ts",
