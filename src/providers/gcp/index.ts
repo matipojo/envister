@@ -38,11 +38,7 @@ export class GcpSecretProvider implements SecretProvider {
     };
   }
 
-  async pushSecret(
-    projectId: string,
-    secretId: string,
-    content: string
-  ): Promise<SecretVersion> {
+  async pushSecret(projectId: string, secretId: string, content: string): Promise<SecretVersion> {
     const client = await createGcpSecretsClient();
     const version = await addGcpSecretVersion(client, projectId, secretId, content);
 
@@ -82,4 +78,3 @@ export class GcpSecretProvider implements SecretProvider {
     };
   }
 }
-

@@ -27,11 +27,7 @@ export async function detectConflict(
     let baseContent = '';
     try {
       const baseVersionNumber = baseMetadata.secretVersion.split('/').pop() || 'latest';
-      const baseVersion = await provider.getSecretVersion(
-        projectId,
-        secretId,
-        baseVersionNumber
-      );
+      const baseVersion = await provider.getSecretVersion(projectId, secretId, baseVersionNumber);
       baseContent = baseVersion.content;
     } catch (error) {
       logger.warn(`Warning: Could not retrieve base version ${baseMetadata.secretVersion}`);
@@ -91,8 +87,8 @@ export function analyzeMerge(
           localValue === undefined
             ? 'local_deleted'
             : baseValue === undefined
-            ? 'local_added'
-            : 'local_modified',
+              ? 'local_added'
+              : 'local_modified',
         baseValue,
         remoteValue,
         localValue,
@@ -104,8 +100,8 @@ export function analyzeMerge(
           remoteValue === undefined
             ? 'remote_deleted'
             : baseValue === undefined
-            ? 'remote_added'
-            : 'remote_modified',
+              ? 'remote_added'
+              : 'remote_modified',
         baseValue,
         remoteValue,
         localValue,
@@ -167,20 +163,20 @@ export function displayConflictSummary(
         conflict.baseValue === undefined
           ? '(not set)'
           : conflict.baseValue.length > maxLen
-          ? conflict.baseValue.substring(0, maxLen - 3) + '...'
-          : conflict.baseValue;
+            ? conflict.baseValue.substring(0, maxLen - 3) + '...'
+            : conflict.baseValue;
       const remoteDisplay =
         conflict.remoteValue === undefined
           ? '(not set)'
           : conflict.remoteValue.length > maxLen
-          ? conflict.remoteValue.substring(0, maxLen - 3) + '...'
-          : conflict.remoteValue;
+            ? conflict.remoteValue.substring(0, maxLen - 3) + '...'
+            : conflict.remoteValue;
       const localDisplay =
         conflict.localValue === undefined
           ? '(not set)'
           : conflict.localValue.length > maxLen
-          ? conflict.localValue.substring(0, maxLen - 3) + '...'
-          : conflict.localValue;
+            ? conflict.localValue.substring(0, maxLen - 3) + '...'
+            : conflict.localValue;
 
       console.log(`      Base:   ${baseDisplay}`);
       console.log(`      Remote: ${remoteDisplay}`);
@@ -310,10 +306,7 @@ export async function handleConflict(
   const analysis = analyzeMerge(baseContent, remoteContent, localContent);
   displayConflictSummary(analysis.conflicts, analysis.autoMergeableChanges);
 
-  const patchFileName = `${path.basename(
-    originalFile,
-    path.extname(originalFile)
-  )}.conflict-patch`;
+  const patchFileName = `${path.basename(originalFile, path.extname(originalFile))}.conflict-patch`;
   await generateConflictPatch(
     patchFileName,
     analysis.conflicts,

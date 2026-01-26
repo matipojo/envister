@@ -100,10 +100,7 @@ describe('AwsSecretProvider', () => {
         content: 'KEY=value',
         timestamp: new Date('2024-01-01').getTime(),
       });
-      expect(mockClient.getAwsSecretValue).toHaveBeenCalledWith(
-        {},
-        'test-project/test-secret'
-      );
+      expect(mockClient.getAwsSecretValue).toHaveBeenCalledWith({}, 'test-project/test-secret');
     });
 
     it('should throw helpful error when secret not found', async () => {
@@ -225,11 +222,7 @@ describe('AwsSecretProvider', () => {
       });
       mockClient.extractSecretContent.mockReturnValue('KEY=value');
 
-      const result = await provider.getSecretVersion(
-        'test-project',
-        'test-secret',
-        'version-123'
-      );
+      const result = await provider.getSecretVersion('test-project', 'test-secret', 'version-123');
 
       expect(result).toEqual({
         name: 'arn:test',

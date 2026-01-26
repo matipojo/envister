@@ -102,4 +102,3 @@ export function extractSecretContent(response: any): string {
 export function isSecretNotFound(error: any): boolean {
   return error instanceof ResourceNotFoundException || error.name === 'ResourceNotFoundException';
 }
-

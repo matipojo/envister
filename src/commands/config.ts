@@ -21,7 +21,8 @@ export async function showConfig(providerName: string): Promise<void> {
       console.log(`   Project ID: ${statusConfig?.projectId}`);
       if (statusConfig?.region) console.log(`   Region: ${statusConfig.region}`);
       if (statusConfig?.secretId) console.log(`   Last Secret: ${statusConfig.secretId}`);
-      if (statusConfig?.secretVersion) console.log(`   Secret Version: ${statusConfig.secretVersion}`);
+      if (statusConfig?.secretVersion)
+        console.log(`   Secret Version: ${statusConfig.secretVersion}`);
       if (statusConfig?.pullTimestamp) console.log(`   Last Pull: ${statusConfig.pullTimestamp}`);
       console.log(`   Created: ${statusConfig?.createdAt}`);
       console.log(`   Updated: ${statusConfig?.updatedAt}`);

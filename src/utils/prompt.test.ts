@@ -104,4 +104,3 @@ describe('promptConfirmation', () => {
     expect(mockQuestion).toHaveBeenCalled();
   });
 });
-

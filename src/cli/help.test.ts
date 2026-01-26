@@ -39,4 +39,3 @@ describe('showHelp', () => {
     expect(consoleLogSpy).toHaveBeenCalledWith(expect.stringContaining('SETUP'));
   });
 });
-

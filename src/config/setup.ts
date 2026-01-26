@@ -16,14 +16,17 @@ function question(rl: readline.Interface, prompt: string): Promise<string> {
   });
 }
 
-export async function runInteractiveSetup(prefilledProjectId?: string, prefilledSecretId?: string): Promise<SetupAnswers> {
+export async function runInteractiveSetup(
+  prefilledProjectId?: string,
+  prefilledSecretId?: string
+): Promise<SetupAnswers> {
   const rl = readline.createInterface({
     input: process.stdin,
     output: process.stdout,
   });
 
   console.log('\n🔐 Welcome to Envister!\n');
-  console.log('Let\'s set up your project configuration.\n');
+  console.log("Let's set up your project configuration.\n");
 
   if (prefilledProjectId || prefilledSecretId) {
     console.log('📋 Detected from command:');
@@ -56,10 +59,7 @@ export async function runInteractiveSetup(prefilledProjectId?: string, prefilled
       if (provider === 'gcp') {
         projectId = await question(rl, '❓ What is your GCP Project ID? ');
       } else if (provider === 'aws') {
-        projectId = await question(
-          rl,
-          '❓ What is your project name (used as secret prefix)? '
-        );
+        projectId = await question(rl, '❓ What is your project name (used as secret prefix)? ');
       } else {
         projectId = await question(rl, '❓ What is your project ID? ');
       }
@@ -72,10 +72,7 @@ export async function runInteractiveSetup(prefilledProjectId?: string, prefilled
     let region: string | undefined;
     if (provider === 'aws') {
       console.log('');
-      const regionAnswer = await question(
-        rl,
-        '❓ AWS Region (press Enter for us-east-1): '
-      );
+      const regionAnswer = await question(rl, '❓ AWS Region (press Enter for us-east-1): ');
       region = regionAnswer || 'us-east-1';
     }
 
@@ -121,4 +118,3 @@ export function parseCliConfig(args: string[]): Partial<SetupAnswers> {
 export function hasMinimalConfig(config: Partial<SetupAnswers>): boolean {
   return !!(config.provider && config.projectId);
 }
-

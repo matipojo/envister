@@ -91,11 +91,7 @@ describe('GcpSecretProvider', () => {
 
       await provider.pullSecret('proj', 'sec');
 
-      expect(secretsClient.accessGcpSecretVersion).toHaveBeenCalledWith(
-        mockClient,
-        'proj',
-        'sec'
-      );
+      expect(secretsClient.accessGcpSecretVersion).toHaveBeenCalledWith(mockClient, 'proj', 'sec');
     });
   });
 
@@ -221,4 +217,3 @@ describe('GcpSecretProvider', () => {
     });
   });
 });
-

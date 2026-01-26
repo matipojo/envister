@@ -41,21 +41,35 @@ export async function main(args: string[] = process.argv.slice(2)): Promise<void
     switch (command) {
       case 'pull': {
         if (!resolved.secretId) {
-          console.error('❌ Missing secret-id. Provide it as argument or run a pull first to save it.');
+          console.error(
+            '❌ Missing secret-id. Provide it as argument or run a pull first to save it.'
+          );
           console.error('   Usage: envister pull <secret-id>');
           process.exit(1);
         }
-        await pullSecret(resolved.projectId, resolved.secretId, resolved.file, resolved.config.provider);
+        await pullSecret(
+          resolved.projectId,
+          resolved.secretId,
+          resolved.file,
+          resolved.config.provider
+        );
         break;
       }
 
       case 'push': {
         if (!resolved.secretId) {
-          console.error('❌ Missing secret-id. Provide it as argument or run a pull first to save it.');
+          console.error(
+            '❌ Missing secret-id. Provide it as argument or run a pull first to save it.'
+          );
           console.error('   Usage: envister push <secret-id>');
           process.exit(1);
         }
-        await pushSecret(resolved.projectId, resolved.secretId, resolved.file, resolved.config.provider);
+        await pushSecret(
+          resolved.projectId,
+          resolved.secretId,
+          resolved.file,
+          resolved.config.provider
+        );
         break;
       }
 

@@ -72,4 +72,3 @@ export function displayChanges(changes: EnvChanges): boolean {
 
   return true;
 }
-

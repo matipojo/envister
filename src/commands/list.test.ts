@@ -74,4 +74,3 @@ describe('listSecretsCommand', () => {
     await expect(listSecretsCommand('test-project', 'gcp')).rejects.toThrow('Permission denied');
   });
 });
-

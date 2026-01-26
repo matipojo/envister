@@ -49,4 +49,3 @@ describe('logger', () => {
     expect(consoleLogSpy).toHaveBeenCalledTimes(10);
   });
 });
-

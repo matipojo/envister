@@ -27,4 +27,3 @@ export function listProviders(): string[] {
 
 registerProvider('gcp', () => new GcpSecretProvider());
 registerProvider('aws', () => new AwsSecretProvider());
-

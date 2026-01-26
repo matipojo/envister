@@ -103,4 +103,3 @@ export function getAwsCredentialsFromEnv(): AwsCredentials | null {
 
   return null;
 }
-

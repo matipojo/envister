@@ -26,4 +26,3 @@ export function parseEnvContent(content: string): EnvVariables {
 
   return envVars;
 }
-

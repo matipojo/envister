@@ -37,7 +37,7 @@ describe('CLI main', () => {
     };
 
     (getConfigManager as jest.Mock).mockReturnValue(mockConfigManager);
-    
+
     // Default resolveArgs mock
     (resolveArgs as jest.Mock).mockResolvedValue({
       config: {
@@ -70,9 +70,11 @@ describe('CLI main', () => {
     });
 
     // Default hasMinimalConfig mock
-    (hasMinimalConfig as jest.Mock).mockImplementation((config: { provider?: string; projectId?: string }) => {
-      return !!(config.provider && config.projectId);
-    });
+    (hasMinimalConfig as jest.Mock).mockImplementation(
+      (config: { provider?: string; projectId?: string }) => {
+        return !!(config.provider && config.projectId);
+      }
+    );
   });
 
   afterEach(() => {
@@ -299,7 +301,14 @@ describe('CLI main', () => {
 
       await main(['pull', 'my-secret', '--provider', 'aws', '--project', 'my-app']);
 
-      expect(resolveArgs).toHaveBeenCalledWith(['pull', 'my-secret', '--provider', 'aws', '--project', 'my-app']);
+      expect(resolveArgs).toHaveBeenCalledWith([
+        'pull',
+        'my-secret',
+        '--provider',
+        'aws',
+        '--project',
+        'my-app',
+      ]);
     });
 
     it('should use resolved args for pull command', async () => {
@@ -350,4 +359,3 @@ describe('CLI main', () => {
     });
   });
 });
-

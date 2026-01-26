@@ -31,7 +31,9 @@ describe('showConfig', () => {
 
     await showConfig('gcp');
 
-    expect(consoleLogSpy).toHaveBeenCalledWith(expect.stringContaining('Current GCP configuration'));
+    expect(consoleLogSpy).toHaveBeenCalledWith(
+      expect.stringContaining('Current GCP configuration')
+    );
     expect(consoleLogSpy).toHaveBeenCalledWith(expect.stringContaining('test@example.com'));
     expect(consoleLogSpy).toHaveBeenCalledWith(expect.stringContaining('test-project'));
   });
@@ -50,4 +52,3 @@ describe('showConfig', () => {
     );
   });
 });
-

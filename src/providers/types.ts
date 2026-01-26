@@ -20,19 +20,19 @@ export interface VersionMetadata {
 
 export interface SecretProvider {
   readonly name: string;
-  
+
   initialize(): Promise<void>;
-  
+
   checkAvailability(): Promise<boolean>;
-  
+
   getConfig(): Promise<{ account: string; project: string }>;
-  
+
   pullSecret(projectId: string, secretId: string): Promise<SecretVersion>;
-  
+
   pushSecret(projectId: string, secretId: string, content: string): Promise<SecretVersion>;
-  
+
   listSecrets(projectId: string): Promise<Secret[]>;
-  
+
   getSecretVersion(projectId: string, secretId: string, version?: string): Promise<SecretVersion>;
 }
 
@@ -42,4 +42,3 @@ export interface ProviderConfig {
   region?: string;
   [key: string]: any;
 }
-

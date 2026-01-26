@@ -55,11 +55,14 @@ describe('pullSecret', () => {
 
     expect(result).toBe('KEY=value');
     expect(fs.writeFile).toHaveBeenCalledWith('.env', 'KEY=value', 'utf8');
-    expect(saveVersionMetadata).toHaveBeenCalledWith('.env', expect.objectContaining({
-      secretVersion: 'projects/test/secrets/test/versions/1',
-      projectId: 'test-project',
-      secretId: 'test-secret',
-    }));
+    expect(saveVersionMetadata).toHaveBeenCalledWith(
+      '.env',
+      expect.objectContaining({
+        secretVersion: 'projects/test/secrets/test/versions/1',
+        projectId: 'test-project',
+        secretId: 'test-secret',
+      })
+    );
   });
 
   it('should skip update when content is identical', async () => {
@@ -137,7 +140,8 @@ describe('pullSecret', () => {
   it('should throw error when pull fails', async () => {
     mockProvider.pullSecret.mockRejectedValue(new Error('Secret not found'));
 
-    await expect(pullSecret('test-project', 'test-secret', '.env', 'gcp')).rejects.toThrow('Secret not found');
+    await expect(pullSecret('test-project', 'test-secret', '.env', 'gcp')).rejects.toThrow(
+      'Secret not found'
+    );
   });
 });
-

@@ -3,16 +3,26 @@ import { SecretProvider } from './types';
 
 class MockProvider implements SecretProvider {
   readonly name = 'mock';
-  
+
   async initialize(): Promise<void> {}
-  async checkAvailability(): Promise<boolean> { return true; }
+  async checkAvailability(): Promise<boolean> {
+    return true;
+  }
   async getConfig(): Promise<{ account: string; project: string }> {
     return { account: 'mock-account', project: 'mock-project' };
   }
-  async pullSecret(): Promise<any> { return { name: 'mock', content: '', timestamp: 0 }; }
-  async pushSecret(): Promise<any> { return { name: 'mock', content: '', timestamp: 0 }; }
-  async listSecrets(): Promise<any[]> { return []; }
-  async getSecretVersion(): Promise<any> { return { name: 'mock', content: '', timestamp: 0 }; }
+  async pullSecret(): Promise<any> {
+    return { name: 'mock', content: '', timestamp: 0 };
+  }
+  async pushSecret(): Promise<any> {
+    return { name: 'mock', content: '', timestamp: 0 };
+  }
+  async listSecrets(): Promise<any[]> {
+    return [];
+  }
+  async getSecretVersion(): Promise<any> {
+    return { name: 'mock', content: '', timestamp: 0 };
+  }
 }
 
 describe('Provider Factory', () => {

@@ -206,4 +206,3 @@ describe('displayChanges', () => {
     expect(consoleLogSpy).toHaveBeenCalledWith(expect.stringContaining('Deleted keys (1)'));
   });
 });
-

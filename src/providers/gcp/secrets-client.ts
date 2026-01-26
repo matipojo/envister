@@ -7,7 +7,9 @@ export async function createGcpSecretsClient(): Promise<SecretManagerServiceClie
   return new SecretManagerServiceClient({
     authClient: {
       async getRequestHeaders() {
-        const headers: Record<string, string> & { forEach?: (cb: (value: string, key: string) => void) => void } = {
+        const headers: Record<string, string> & {
+          forEach?: (cb: (value: string, key: string) => void) => void;
+        } = {
           authorization: `Bearer ${token}`,
         };
         headers.forEach = function (callback: (value: string, key: string) => void) {
@@ -67,4 +69,3 @@ export function getGcpSecretContent(version: any): string {
   }
   return '';
 }
-

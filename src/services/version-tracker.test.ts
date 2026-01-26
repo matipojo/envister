@@ -153,4 +153,3 @@ describe('saveVersionMetadata', () => {
     expect(savedContent).toContain('  ');
   });
 });
-

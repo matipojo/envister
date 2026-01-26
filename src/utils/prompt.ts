@@ -1,6 +1,8 @@
 import * as readline from 'readline';
 
-export function promptConfirmation(message = 'Do you want to continue with these changes?'): Promise<boolean> {
+export function promptConfirmation(
+  message = 'Do you want to continue with these changes?'
+): Promise<boolean> {
   return new Promise((resolve) => {
     const rl = readline.createInterface({
       input: process.stdin,
@@ -13,4 +15,3 @@ export function promptConfirmation(message = 'Do you want to continue with these
     });
   });
 }
-

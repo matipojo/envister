@@ -53,13 +53,19 @@ describe('pushSecret', () => {
     const result = await pushSecret('test-project', 'test-secret', '.env', 'gcp');
 
     expect(result).toEqual(mockVersion);
-    expect(mockProvider.pushSecret).toHaveBeenCalledWith('test-project', 'test-secret', 'KEY=value');
+    expect(mockProvider.pushSecret).toHaveBeenCalledWith(
+      'test-project',
+      'test-secret',
+      'KEY=value'
+    );
   });
 
   it('should throw error when file does not exist', async () => {
     (fs.access as jest.Mock).mockRejectedValue(new Error('File not found'));
 
-    await expect(pushSecret('test-project', 'test-secret', '.env', 'gcp')).rejects.toThrow('File not found: .env');
+    await expect(pushSecret('test-project', 'test-secret', '.env', 'gcp')).rejects.toThrow(
+      'File not found: .env'
+    );
   });
 
   it('should skip update when content is identical', async () => {
@@ -168,4 +174,3 @@ describe('pushSecret', () => {
     expect(fs.readFile).toHaveBeenCalledWith('.env', 'utf8');
   });
 });
-

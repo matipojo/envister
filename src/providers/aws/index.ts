@@ -1,10 +1,5 @@
 import { SecretProvider, SecretVersion, Secret } from '../types';
-import {
-  checkAwsCliAvailable,
-  checkAwsAuthentication,
-  getAwsConfig,
-  getAwsRegion,
-} from './auth';
+import { checkAwsCliAvailable, checkAwsAuthentication, getAwsConfig, getAwsRegion } from './auth';
 import {
   createAwsSecretsClient,
   getAwsSecretValue,
@@ -78,17 +73,13 @@ export class AwsSecretProvider implements SecretProvider {
     }
   }
 
-  async pushSecret(
-    projectId: string,
-    secretId: string,
-    content: string
-  ): Promise<SecretVersion> {
+  async pushSecret(projectId: string, secretId: string, content: string): Promise<SecretVersion> {
     const client = await createAwsSecretsClient(this.region);
     const secretName = this.buildSecretName(projectId, secretId);
 
     try {
       await describeAwsSecret(client, secretName);
-      
+
       const response = await updateAwsSecretValue(client, secretName, content);
 
       return {

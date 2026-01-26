@@ -216,4 +216,3 @@ describe('AWS Secrets Client', () => {
     });
   });
 });
-

@@ -80,4 +80,3 @@ export async function getGcloudConfig(): Promise<{ account: string; project: str
     throw new Error('Failed to get gcloud configuration. Make sure gcloud is properly configured.');
   }
 }
-

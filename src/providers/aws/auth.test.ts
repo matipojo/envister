@@ -66,9 +66,7 @@ describe('AWS Auth', () => {
       const result = await checkAwsAuthentication();
 
       expect(result).toBe(false);
-      expect(consoleLogSpy).toHaveBeenCalledWith(
-        expect.stringContaining('Configure AWS CLI')
-      );
+      expect(consoleLogSpy).toHaveBeenCalledWith(expect.stringContaining('Configure AWS CLI'));
     });
   });
 
@@ -79,7 +77,10 @@ describe('AWS Auth', () => {
         callCount++;
         if (callCount === 1) {
           callback(null, {
-            stdout: JSON.stringify({ Account: '123456789', Arn: 'arn:aws:iam::123456789:user/test' }),
+            stdout: JSON.stringify({
+              Account: '123456789',
+              Arn: 'arn:aws:iam::123456789:user/test',
+            }),
           });
         } else {
           callback(null, { stdout: 'us-west-2\n' });
@@ -116,9 +117,7 @@ describe('AWS Auth', () => {
         callback(new Error('AWS CLI not configured'));
       }) as any);
 
-      await expect(getAwsConfig()).rejects.toThrow(
-        'Failed to get AWS configuration'
-      );
+      await expect(getAwsConfig()).rejects.toThrow('Failed to get AWS configuration');
     });
   });
 
@@ -228,4 +227,3 @@ describe('AWS Auth', () => {
     });
   });
 });
-

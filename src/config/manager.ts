@@ -69,11 +69,7 @@ export class ConfigManager {
     return sorted as EnvisterStatus;
   }
 
-  async initialize(
-    provider: string,
-    projectId: string,
-    region?: string
-  ): Promise<EnvisterStatus> {
+  async initialize(provider: string, projectId: string, region?: string): Promise<EnvisterStatus> {
     const now = this.formatTimestamp(new Date());
     const status: EnvisterStatus = {
       version: STATUS_VERSION,

@@ -56,7 +56,9 @@ export async function pullSecret(
     }
 
     console.log(
-      shouldCompare ? '\n📁 Saving secret content to file...' : '📁 Saving secret content to file...'
+      shouldCompare
+        ? '\n📁 Saving secret content to file...'
+        : '📁 Saving secret content to file...'
     );
     await fs.writeFile(outputFile, secretData, 'utf8');
 

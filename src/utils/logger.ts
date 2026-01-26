@@ -14,4 +14,3 @@ export const logger = {
   tip: (message: string) => console.log(`💡 ${message}`),
   rocket: (message: string) => console.log(`🚀 ${message}`),
 };
-

@@ -47,7 +47,13 @@ describe('detectConflict', () => {
       content: 'remote content',
     });
 
-    const result = await detectConflict(mockProvider, 'project', 'secret', 'local content', baseMetadata);
+    const result = await detectConflict(
+      mockProvider,
+      'project',
+      'secret',
+      'local content',
+      baseMetadata
+    );
 
     expect(result.hasConflict).toBe(false);
   });
@@ -71,7 +77,13 @@ describe('detectConflict', () => {
         content: 'base content',
       });
 
-    const result = await detectConflict(mockProvider, 'project', 'secret', 'local content', baseMetadata);
+    const result = await detectConflict(
+      mockProvider,
+      'project',
+      'secret',
+      'local content',
+      baseMetadata
+    );
 
     expect(result.hasConflict).toBe(true);
     expect(result.baseContent).toBe('base content');
@@ -95,7 +107,13 @@ describe('detectConflict', () => {
       })
       .mockRejectedValueOnce(new Error('Version not found'));
 
-    const result = await detectConflict(mockProvider, 'project', 'secret', 'local content', baseMetadata);
+    const result = await detectConflict(
+      mockProvider,
+      'project',
+      'secret',
+      'local content',
+      baseMetadata
+    );
 
     expect(result.hasConflict).toBe(true);
     expect(result.baseContent).toBe('');
@@ -212,9 +230,12 @@ describe('analyzeMerge', () => {
   });
 
   it('should handle complex merge scenarios', () => {
-    const base = 'KEEP=same\nUPDATE_LOCAL=old\nUPDATE_REMOTE=old\nCONFLICT=old\nDELETE_LOCAL=gone\nDELETE_REMOTE=gone';
-    const remote = 'KEEP=same\nUPDATE_LOCAL=old\nUPDATE_REMOTE=remote_new\nCONFLICT=remote_new\nDELETE_LOCAL=gone\nNEW_REMOTE=added';
-    const local = 'KEEP=same\nUPDATE_LOCAL=local_new\nUPDATE_REMOTE=old\nCONFLICT=local_new\nDELETE_REMOTE=gone\nNEW_LOCAL=added';
+    const base =
+      'KEEP=same\nUPDATE_LOCAL=old\nUPDATE_REMOTE=old\nCONFLICT=old\nDELETE_LOCAL=gone\nDELETE_REMOTE=gone';
+    const remote =
+      'KEEP=same\nUPDATE_LOCAL=old\nUPDATE_REMOTE=remote_new\nCONFLICT=remote_new\nDELETE_LOCAL=gone\nNEW_REMOTE=added';
+    const local =
+      'KEEP=same\nUPDATE_LOCAL=local_new\nUPDATE_REMOTE=old\nCONFLICT=local_new\nDELETE_REMOTE=gone\nNEW_LOCAL=added';
 
     const result = analyzeMerge(base, remote, local);
 
@@ -428,4 +449,3 @@ describe('handleConflict', () => {
     expect(consoleLogSpy).toHaveBeenCalledWith(expect.stringContaining('Three-Way Merge Analysis'));
   });
 });
-

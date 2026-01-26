@@ -134,7 +134,9 @@ export async function resolveArgs(args: string[]): Promise<ResolvedArgs> {
 }
 
 // Keep old export for backwards compatibility during transition
-export async function resolveConfig(args: string[]): Promise<ResolvedConfig & { secretId?: string }> {
+export async function resolveConfig(
+  args: string[]
+): Promise<ResolvedConfig & { secretId?: string }> {
   const resolved = await resolveArgs(args);
   return {
     ...resolved.config,

@@ -104,9 +104,7 @@ describe('gcloud-auth', () => {
         callback(new Error('Config not found'));
       }) as any);
 
-      await expect(getGcloudConfig()).rejects.toThrow(
-        'Failed to get gcloud configuration'
-      );
+      await expect(getGcloudConfig()).rejects.toThrow('Failed to get gcloud configuration');
     });
 
     it('should handle malformed JSON', async () => {
@@ -118,4 +116,3 @@ describe('gcloud-auth', () => {
     });
   });
 });
-
