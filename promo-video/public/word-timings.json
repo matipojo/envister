@@ -1,0 +1,727 @@
+[
+  {
+    "word": "Okay",
+    "start": 0,
+    "end": 0.29
+  },
+  {
+    "word": "so",
+    "start": 0.36,
+    "end": 0.476
+  },
+  {
+    "word": "you",
+    "start": 0.546,
+    "end": 0.673
+  },
+  {
+    "word": "know",
+    "start": 0.743,
+    "end": 0.952
+  },
+  {
+    "word": "when",
+    "start": 1.01,
+    "end": 1.138
+  },
+  {
+    "word": "you're",
+    "start": 1.173,
+    "end": 1.347
+  },
+  {
+    "word": "sharing",
+    "start": 1.393,
+    "end": 1.916
+  },
+  {
+    "word": "dot",
+    "start": 2.009,
+    "end": 2.276
+  },
+  {
+    "word": "env",
+    "start": 2.392,
+    "end": 2.612
+  },
+  {
+    "word": "files",
+    "start": 2.856,
+    "end": 3.344
+  },
+  {
+    "word": "through",
+    "start": 3.437,
+    "end": 3.715
+  },
+  {
+    "word": "Slack",
+    "start": 3.762,
+    "end": 4.122
+  },
+  {
+    "word": "and",
+    "start": 4.18,
+    "end": 4.249
+  },
+  {
+    "word": "it's",
+    "start": 4.284,
+    "end": 4.412
+  },
+  {
+    "word": "like...",
+    "start": 4.493,
+    "end": 5.004
+  },
+  {
+    "word": "total",
+    "start": 5.329,
+    "end": 5.642
+  },
+  {
+    "word": "chaos?",
+    "start": 5.7,
+    "end": 6.362
+  },
+  {
+    "word": "Alice",
+    "start": 6.687,
+    "end": 7.036
+  },
+  {
+    "word": "sends",
+    "start": 7.059,
+    "end": 7.291
+  },
+  {
+    "word": "hers,",
+    "start": 7.338,
+    "end": 7.767
+  },
+  {
+    "word": "Bob",
+    "start": 7.976,
+    "end": 8.255
+  },
+  {
+    "word": "sends",
+    "start": 8.336,
+    "end": 8.568
+  },
+  {
+    "word": "his,",
+    "start": 8.615,
+    "end": 8.905
+  },
+  {
+    "word": "and",
+    "start": 8.928,
+    "end": 9.021
+  },
+  {
+    "word": "you're",
+    "start": 9.067,
+    "end": 9.23
+  },
+  {
+    "word": "just",
+    "start": 9.265,
+    "end": 9.438
+  },
+  {
+    "word": "sitting",
+    "start": 9.589,
+    "end": 9.891
+  },
+  {
+    "word": "there",
+    "start": 9.926,
+    "end": 10.077
+  },
+  {
+    "word": "like",
+    "start": 10.123,
+    "end": 10.309
+  },
+  {
+    "word": "\"wait",
+    "start": 10.483,
+    "end": 10.925
+  },
+  {
+    "word": "which",
+    "start": 10.994,
+    "end": 11.192
+  },
+  {
+    "word": "one",
+    "start": 11.25,
+    "end": 11.401
+  },
+  {
+    "word": "do",
+    "start": 11.424,
+    "end": 11.505
+  },
+  {
+    "word": "I",
+    "start": 11.598,
+    "end": 11.668
+  },
+  {
+    "word": "use?\"",
+    "start": 11.784,
+    "end": 12.387
+  },
+  {
+    "word": "And",
+    "start": 12.771,
+    "end": 12.956
+  },
+  {
+    "word": "THEN",
+    "start": 13.026,
+    "end": 13.212
+  },
+  {
+    "word": "your",
+    "start": 13.27,
+    "end": 13.409
+  },
+  {
+    "word": "app",
+    "start": 13.467,
+    "end": 13.664
+  },
+  {
+    "word": "crashes",
+    "start": 13.734,
+    "end": 14.257
+  },
+  {
+    "word": "because",
+    "start": 14.315,
+    "end": 14.651
+  },
+  {
+    "word": "of",
+    "start": 14.686,
+    "end": 14.744
+  },
+  {
+    "word": "a",
+    "start": 14.802,
+    "end": 14.825
+  },
+  {
+    "word": "missing",
+    "start": 14.907,
+    "end": 15.209
+  },
+  {
+    "word": "environment",
+    "start": 15.267,
+    "end": 15.789
+  },
+  {
+    "word": "variable.",
+    "start": 15.836,
+    "end": 16.486
+  },
+  {
+    "word": "We've",
+    "start": 16.73,
+    "end": 16.985
+  },
+  {
+    "word": "all",
+    "start": 17.031,
+    "end": 17.252
+  },
+  {
+    "word": "been",
+    "start": 17.322,
+    "end": 17.496
+  },
+  {
+    "word": "there",
+    "start": 17.531,
+    "end": 17.682
+  },
+  {
+    "word": "right?",
+    "start": 17.728,
+    "end": 18.146
+  },
+  {
+    "word": "So",
+    "start": 18.355,
+    "end": 18.494
+  },
+  {
+    "word": "I",
+    "start": 18.564,
+    "end": 18.61
+  },
+  {
+    "word": "found",
+    "start": 18.761,
+    "end": 18.982
+  },
+  {
+    "word": "this",
+    "start": 19.017,
+    "end": 19.156
+  },
+  {
+    "word": "tool",
+    "start": 19.202,
+    "end": 19.446
+  },
+  {
+    "word": "called",
+    "start": 19.504,
+    "end": 19.736
+  },
+  {
+    "word": "Envister",
+    "start": 19.818,
+    "end": 20.456
+  },
+  {
+    "word": "and",
+    "start": 20.607,
+    "end": 20.805
+  },
+  {
+    "word": "it",
+    "start": 20.863,
+    "end": 20.956
+  },
+  {
+    "word": "literally",
+    "start": 21.106,
+    "end": 21.513
+  },
+  {
+    "word": "solves",
+    "start": 21.571,
+    "end": 21.849
+  },
+  {
+    "word": "everything.",
+    "start": 21.896,
+    "end": 22.465
+  },
+  {
+    "word": "You",
+    "start": 23.161,
+    "end": 23.301
+  },
+  {
+    "word": "just",
+    "start": 23.382,
+    "end": 23.556
+  },
+  {
+    "word": "run",
+    "start": 23.614,
+    "end": 23.812
+  },
+  {
+    "word": "one",
+    "start": 23.904,
+    "end": 24.125
+  },
+  {
+    "word": "command",
+    "start": 24.171,
+    "end": 24.671
+  },
+  {
+    "word": "and",
+    "start": 24.822,
+    "end": 25.019
+  },
+  {
+    "word": "it",
+    "start": 25.077,
+    "end": 25.158
+  },
+  {
+    "word": "pulls",
+    "start": 25.216,
+    "end": 25.53
+  },
+  {
+    "word": "your",
+    "start": 25.576,
+    "end": 25.716
+  },
+  {
+    "word": "secrets",
+    "start": 25.797,
+    "end": 26.296
+  },
+  {
+    "word": "straight",
+    "start": 26.505,
+    "end": 26.83
+  },
+  {
+    "word": "from",
+    "start": 26.853,
+    "end": 26.981
+  },
+  {
+    "word": "the",
+    "start": 27.028,
+    "end": 27.097
+  },
+  {
+    "word": "cloud.",
+    "start": 27.132,
+    "end": 27.713
+  },
+  {
+    "word": "Like",
+    "start": 28.409,
+    "end": 28.641
+  },
+  {
+    "word": "AWS,",
+    "start": 28.711,
+    "end": 29.408
+  },
+  {
+    "word": "GCP,",
+    "start": 29.454,
+    "end": 29.953
+  },
+  {
+    "word": "whatever",
+    "start": 29.977,
+    "end": 30.232
+  },
+  {
+    "word": "you",
+    "start": 30.278,
+    "end": 30.348
+  },
+  {
+    "word": "use.",
+    "start": 30.418,
+    "end": 30.812
+  },
+  {
+    "word": "And",
+    "start": 31.254,
+    "end": 31.405
+  },
+  {
+    "word": "the",
+    "start": 31.451,
+    "end": 31.521
+  },
+  {
+    "word": "BEST",
+    "start": 31.567,
+    "end": 31.765
+  },
+  {
+    "word": "part?",
+    "start": 31.811,
+    "end": 32.182
+  },
+  {
+    "word": "Before",
+    "start": 32.241,
+    "end": 32.508
+  },
+  {
+    "word": "you",
+    "start": 32.531,
+    "end": 32.6
+  },
+  {
+    "word": "push",
+    "start": 32.682,
+    "end": 32.902
+  },
+  {
+    "word": "any",
+    "start": 32.96,
+    "end": 33.111
+  },
+  {
+    "word": "changes,",
+    "start": 33.169,
+    "end": 33.947
+  },
+  {
+    "word": "it",
+    "start": 34.121,
+    "end": 34.261
+  },
+  {
+    "word": "shows",
+    "start": 34.342,
+    "end": 34.632
+  },
+  {
+    "word": "you",
+    "start": 34.679,
+    "end": 34.76
+  },
+  {
+    "word": "exactly",
+    "start": 34.841,
+    "end": 35.375
+  },
+  {
+    "word": "what's",
+    "start": 35.422,
+    "end": 35.619
+  },
+  {
+    "word": "different.",
+    "start": 35.665,
+    "end": 36.13
+  },
+  {
+    "word": "New",
+    "start": 36.641,
+    "end": 36.826
+  },
+  {
+    "word": "stuff,",
+    "start": 36.896,
+    "end": 37.326
+  },
+  {
+    "word": "deleted",
+    "start": 37.384,
+    "end": 37.802
+  },
+  {
+    "word": "stuff,",
+    "start": 37.837,
+    "end": 38.185
+  },
+  {
+    "word": "everything.",
+    "start": 38.208,
+    "end": 38.939
+  },
+  {
+    "word": "And",
+    "start": 38.986,
+    "end": 39.125
+  },
+  {
+    "word": "if",
+    "start": 39.172,
+    "end": 39.23
+  },
+  {
+    "word": "someone",
+    "start": 39.299,
+    "end": 39.659
+  },
+  {
+    "word": "else",
+    "start": 39.717,
+    "end": 39.984
+  },
+  {
+    "word": "changed",
+    "start": 40.031,
+    "end": 40.344
+  },
+  {
+    "word": "something?",
+    "start": 40.367,
+    "end": 40.913
+  },
+  {
+    "word": "It",
+    "start": 41.424,
+    "end": 41.575
+  },
+  {
+    "word": "catches",
+    "start": 41.645,
+    "end": 42.074
+  },
+  {
+    "word": "the",
+    "start": 42.121,
+    "end": 42.19
+  },
+  {
+    "word": "conflict",
+    "start": 42.26,
+    "end": 42.759
+  },
+  {
+    "word": "and",
+    "start": 42.806,
+    "end": 42.898
+  },
+  {
+    "word": "shows",
+    "start": 42.957,
+    "end": 43.2
+  },
+  {
+    "word": "you",
+    "start": 43.247,
+    "end": 43.328
+  },
+  {
+    "word": "both",
+    "start": 43.421,
+    "end": 43.63
+  },
+  {
+    "word": "versions",
+    "start": 43.688,
+    "end": 44.094
+  },
+  {
+    "word": "so",
+    "start": 44.141,
+    "end": 44.292
+  },
+  {
+    "word": "you",
+    "start": 44.373,
+    "end": 44.454
+  },
+  {
+    "word": "can",
+    "start": 44.489,
+    "end": 44.605
+  },
+  {
+    "word": "merge",
+    "start": 44.652,
+    "end": 44.849
+  },
+  {
+    "word": "them",
+    "start": 44.872,
+    "end": 44.988
+  },
+  {
+    "word": "properly.",
+    "start": 45.035,
+    "end": 45.685
+  },
+  {
+    "word": "Honestly",
+    "start": 46.068,
+    "end": 46.532
+  },
+  {
+    "word": "it's",
+    "start": 46.59,
+    "end": 46.718
+  },
+  {
+    "word": "like",
+    "start": 46.788,
+    "end": 47.113
+  },
+  {
+    "word": "git",
+    "start": 47.183,
+    "end": 47.403
+  },
+  {
+    "word": "but",
+    "start": 47.473,
+    "end": 47.647
+  },
+  {
+    "word": "for",
+    "start": 47.705,
+    "end": 47.856
+  },
+  {
+    "word": "your",
+    "start": 47.926,
+    "end": 48.054
+  },
+  {
+    "word": "environment",
+    "start": 48.1,
+    "end": 48.506
+  },
+  {
+    "word": "variables",
+    "start": 48.541,
+    "end": 49.029
+  },
+  {
+    "word": "and",
+    "start": 49.075,
+    "end": 49.18
+  },
+  {
+    "word": "I'm",
+    "start": 49.238,
+    "end": 49.366
+  },
+  {
+    "word": "obsessed.",
+    "start": 49.435,
+    "end": 50.132
+  },
+  {
+    "word": "Link",
+    "start": 50.341,
+    "end": 50.585
+  },
+  {
+    "word": "in",
+    "start": 50.631,
+    "end": 50.689
+  },
+  {
+    "word": "bio",
+    "start": 50.747,
+    "end": 51.037
+  },
+  {
+    "word": "if",
+    "start": 51.061,
+    "end": 51.119
+  },
+  {
+    "word": "you",
+    "start": 51.153,
+    "end": 51.223
+  },
+  {
+    "word": "want",
+    "start": 51.27,
+    "end": 51.42
+  },
+  {
+    "word": "to",
+    "start": 51.444,
+    "end": 51.49
+  },
+  {
+    "word": "try",
+    "start": 51.537,
+    "end": 51.78
+  },
+  {
+    "word": "it!",
+    "start": 51.838,
+    "end": 51.955
+  }
+]

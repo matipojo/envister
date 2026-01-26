@@ -11,3 +11,7 @@ coverage/
 
 # Note: .envister.status.json is NOT ignored - it should be committed to git
 # This allows teams to share provider configuration
+
+# Promo video - exclude generated/large files
+promo-video/out/
+promo-video/public/*.mp3
