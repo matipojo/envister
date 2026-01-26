@@ -1,0 +1,47 @@
+{
+	"root": true,
+	"parser": "@typescript-eslint/parser",
+	"parserOptions": {
+		"ecmaVersion": 2020,
+		"sourceType": "module",
+		"project": "./tsconfig.json"
+	},
+	"plugins": ["@typescript-eslint"],
+	"extends": [
+		"eslint:recommended",
+		"plugin:@typescript-eslint/recommended"
+	],
+	"env": {
+		"node": true
+	},
+	"rules": {
+		"@typescript-eslint/explicit-function-return-type": "off",
+		"@typescript-eslint/no-explicit-any": "warn",
+		"@typescript-eslint/no-unused-vars": ["error", { "argsIgnorePattern": "^_" }]
+	},
+	"overrides": [
+		{
+			"files": ["**/*.test.ts", "**/*.spec.ts"],
+			"parserOptions": {
+				"project": null
+			},
+			"env": {
+				"jest": true
+			},
+			"globals": {
+				"describe": "readonly",
+				"it": "readonly",
+				"expect": "readonly",
+				"beforeEach": "readonly",
+				"afterEach": "readonly",
+				"beforeAll": "readonly",
+				"afterAll": "readonly",
+				"jest": "readonly"
+			},
+			"rules": {
+				"@typescript-eslint/no-var-requires": "off"
+			}
+		}
+	],
+	"ignorePatterns": ["dist/", "node_modules/", "*.js"]
+}

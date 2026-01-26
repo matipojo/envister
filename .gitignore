@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+*.envister-meta
+*.conflict-patch
+coverage/
+.DS_Store
+
+# Note: .envister.status.json is NOT ignored - it should be committed to git
+# This allows teams to share provider configuration
